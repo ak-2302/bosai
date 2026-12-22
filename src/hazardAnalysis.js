@@ -134,7 +134,7 @@ export function findNearestShelters(position, records) {
 
 async function loadShelters() {
   if (!shelterDataPromise) {
-    shelterDataPromise = fetch("/data/shelters.json")
+    shelterDataPromise = fetch(`${import.meta.env.BASE_URL}data/shelters.json`)
       .then((response) => {
         if (!response.ok) throw new Error("避難場所データを取得できません");
         return response.json();

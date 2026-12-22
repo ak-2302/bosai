@@ -46,6 +46,14 @@ npm run build
 npm run preview
 ```
 
+## GitHub Pagesでの公開
+
+- 公開先は `https://ak-2302.github.io/bosai/`。Viteの配布用ビルドでは `/bosai/` をベースパスにします。ローカル開発は `/` です。
+- リポジトリの **Settings → Pages → Build and deployment → Source** は **GitHub Actions** に設定します。
+- `main` に変更が入ると、[公開ワークフロー](.github/workflows/deploy-pages.yml)がテスト、ビルド、`dist` の公開を順に実行します。`dev` へのpushでは公開しません。
+- `dev` の内容を確認して `main` にマージすると、公開先が更新されます。実行結果はGitHubの **Actions** で確認できます。
+- 独自ドメインや別名のリポジトリへ移す場合は、[vite.config.js](vite.config.js)の `base` とこの公開先を変更してください。
+
 ## データと利用上の注意
 
 - 背景地図：© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
