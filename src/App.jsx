@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import React, { useCallback, useMemo, useRef, useState } from "react";
 import {
   CircleMarker,
   MapContainer,
@@ -9,13 +9,30 @@ import {
 } from "react-leaflet";
 import L from "leaflet";
 import DesktopSidebar from "./DesktopSidebar";
+import tsukubaShelterData from "./data/tsukuba-shelters.json";
 import { getCurrentLocation } from "./geolocation";
 import { DATA_SOURCE_URL, hazardLayers } from "./hazardLayers";
+import ShelterModal from "./ShelterModal";
+import { groupSheltersByPosition } from "./shelterGroups";
 import Tutorial from "./Tutorial";
 
 const INITIAL_CENTER = [36.2, 138.25];
 const INITIAL_ZOOM = 5;
 const MY_TIMELINE_URL = "https://sonpo-bosai.jp/sonpo_digital_my_timeline/";
+const TSUKUBA_SHELTERS = tsukubaShelterData.shelters;
+const TSUKUBA_SHELTER_GROUPS = groupSheltersByPosition(TSUKUBA_SHELTERS);
+const TSUKUBA_SHELTER_BOUNDS = L.latLngBounds(
+  TSUKUBA_SHELTERS.map((shelter) => shelter.position),
+);
+
+function MapZoomObserver({ onZoomChange }) {
+  useMapEvents({
+    zoomend(event) {
+      onZoomChange(event.target.getZoom());
+    },
+  });
+  return null;
+}
 
 function MapClickSelector({ onSelect }) {
   useMapEvents({
@@ -213,6 +230,9 @@ function LayerInspector({
 function App() {
   const [selectedPlace, setSelectedPlace] = useState(null);
   const [map, setMap] = useState(null);
+  const [mapZoom, setMapZoom] = useState(INITIAL_ZOOM);
+  const [selectedShelters, setSelectedShelters] = useState(null);
+  const shelterMarkerRef = useRef(null);
   const [activeIds, setActiveIds] = useState(["flood"]);
   const [selectedId, setSelectedId] = useState("flood");
   const [opacities, setOpacities] = useState({
@@ -241,6 +261,22 @@ function App() {
       }),
     [],
   );
+  const shelterIcons = useMemo(
+    () =>
+      Object.fromEntries(
+        ["general", "welfare", "multiple"].map((type) => [
+          type,
+          L.divIcon({
+            className: `shelter_pin_wrapper ${type}`,
+            html: `<span class="shelter_pin" aria-hidden="true">${type === "welfare" ? "福" : type === "multiple" ? "2" : "避"}</span>`,
+            iconSize: [28, 34],
+            iconAnchor: [14, 32],
+          }),
+        ]),
+      ),
+    [],
+  );
+  const closeShelterModal = useCallback(() => setSelectedShelters(null), []);
   const toggleLayer = (id, forceVisible) =>
     setActiveIds((ids) => {
       const visible =
@@ -284,6 +320,14 @@ function App() {
       });
     }
   };
+  const handleShowTsukubaShelters = () => {
+    setSettingsOpen(false);
+    setTutorialOpen(false);
+    map?.fitBounds(TSUKUBA_SHELTER_BOUNDS, {
+      padding: [42, 42],
+      maxZoom: 12,
+    });
+  };
   return (
     <main className="app_shell">
       <header className="top_bar">
@@ -312,6 +356,7 @@ function App() {
           zoomControl={false}
         >
           <MapClickSelector onSelect={handleMapSelect} />
+          <MapZoomObserver onZoomChange={setMapZoom} />
           <TileLayer
             attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
@@ -332,7 +377,11 @@ function App() {
             ))}
           {selectedPlace && (
             <>
-              <Marker position={selectedPlace.position} icon={markerIcon}>
+              <Marker
+                position={selectedPlace.position}
+                icon={markerIcon}
+                zIndexOffset={1000}
+              >
                 <Tooltip direction="top" offset={[0, -36]} permanent>
                   {selectedPlace.label}
                 </Tooltip>
@@ -364,6 +413,33 @@ function App() {
               </Tooltip>
             </CircleMarker>
           )}
+          {mapZoom >= 10 &&
+            TSUKUBA_SHELTER_GROUPS.map((group) => (
+              <Marker
+                key={group[0].id}
+                position={group[0].position}
+                icon={
+                  shelterIcons[group.length > 1 ? "multiple" : group[0].type]
+                }
+                title={
+                  group.length > 1
+                    ? `${group[0].name}ほか（指定避難所${group.length}件）`
+                    : `${group[0].name}（${group[0].type === "welfare" ? "福祉避難所" : "指定避難所"}）`
+                }
+                eventHandlers={{
+                  click(event) {
+                    shelterMarkerRef.current = event.target.getElement();
+                    setSelectedShelters(group);
+                  },
+                }}
+              >
+                <Tooltip direction="top">
+                  {group.length > 1
+                    ? `${group[0].name}ほか${group.length - 1}件`
+                    : group[0].name}
+                </Tooltip>
+              </Marker>
+            ))}
         </MapContainer>
         {tutorialOpen ? (
           <Tutorial
@@ -447,6 +523,13 @@ function App() {
           </button>
           <button
             type="button"
+            className="shelter_jump_button"
+            onClick={handleShowTsukubaShelters}
+          >
+            つくば市の指定避難所（{TSUKUBA_SHELTERS.length}件）
+          </button>
+          <button
+            type="button"
             className="tutorial_open_button"
             onClick={() => {
               setSettingsOpen(false);
@@ -476,9 +559,17 @@ function App() {
           <span>
             PNGタイルを利用した独自UIです。情報を選んで重ねて確認できます。
           </span>
-          <span>データ出典：国土地理院・国土交通省</span>
+          <span>データ出典：国土地理院・国土交通省・つくば市</span>
         </footer>
       </section>
+      {selectedShelters && (
+        <ShelterModal
+          shelters={selectedShelters}
+          sourceUrl={tsukubaShelterData.sources.cityList}
+          onClose={closeShelterModal}
+          returnFocusTo={shelterMarkerRef.current}
+        />
+      )}
     </main>
   );
 }

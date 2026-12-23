@@ -1,0 +1,1429 @@
+{
+  "city": "茨城県つくば市",
+  "listAsOf": "2026-04",
+  "gsiPositionsAsOf": "2026-06-30",
+  "sources": {
+    "cityList": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/shichokoshitsukikikanrika/gyomuannai/1/2/1000609.html",
+    "cityCsv": "https://www.city.tsukuba.lg.jp/material/files/group/4/202604_hinannjo.csv",
+    "gsiGeojson": "https://hinanmap.gsi.go.jp/hinanjocp/defaultFtpData/geoJSON/08220_1.geojson",
+    "cityGym": "https://www.city.tsukuba.lg.jp/shisetsu/kouensports/sports/18968.html"
+  },
+  "shelters": [
+    {
+      "id": 1,
+      "name": "大曽根小学校",
+      "address": "つくば市大曽根2917",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.136809,
+        140.089464
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 2,
+      "name": "前野小学校",
+      "address": "つくば市前野1367",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.139885,
+        140.056349
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 3,
+      "name": "要小学校",
+      "address": "つくば市要449-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.110519,
+        140.079364
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 4,
+      "name": "吉沼小学校",
+      "address": "つくば市吉沼1010",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.14434,
+        140.015086
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 5,
+      "name": "大穂中学校",
+      "address": "つくば市篠崎475",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.138995,
+        140.061818
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 6,
+      "name": "沼崎小学校",
+      "address": "つくば市沼崎1650",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.11166,
+        140.058445
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 7,
+      "name": "今鹿島小学校",
+      "address": "つくば市今鹿島1762",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.128935,
+        140.042789
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 8,
+      "name": "上郷小学校",
+      "address": "つくば市上郷2499",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.096293,
+        140.0154
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 9,
+      "name": "豊里中学校",
+      "address": "つくば市高野1213",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.108247,
+        140.036809
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 10,
+      "name": "谷田部小学校",
+      "address": "つくば市谷田部2938",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.034227,
+        140.074159
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 11,
+      "name": "谷田部南小学校",
+      "address": "つくば市境田191-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.010552,
+        140.080147
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 12,
+      "name": "真瀬小学校",
+      "address": "つくば市真瀬2103",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.058265,
+        140.035058
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 13,
+      "name": "島名小学校",
+      "address": "つくば市島名537-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.070886,
+        140.047993
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 14,
+      "name": "葛城小学校",
+      "address": "つくば市苅間689",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.079239,
+        140.095604
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 15,
+      "name": "柳橋小学校",
+      "address": "つくば市柳橋360",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.059085,
+        140.082472
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 16,
+      "name": "小野川小学校",
+      "address": "つくば市館野731",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.04097,
+        140.11504
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 17,
+      "name": "手代木南小学校",
+      "address": "つくば市松代4-24",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.066069,
+        140.102863
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 18,
+      "name": "二の宮小学校",
+      "address": "つくば市二の宮4-11",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.058994,
+        140.117964
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 19,
+      "name": "松代小学校",
+      "address": "つくば市松代3-3-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.070458,
+        140.102007
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 20,
+      "name": "東小学校",
+      "address": "つくば市東2-24",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.055032,
+        140.1304
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 21,
+      "name": "谷田部中学校",
+      "address": "つくば市谷田部6100",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.045171,
+        140.079584
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 22,
+      "name": "高山中学校",
+      "address": "つくば市下河原崎503",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.063179,
+        140.041258
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 23,
+      "name": "手代木中学校",
+      "address": "つくば市松代5-10",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.063015,
+        140.106444
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 24,
+      "name": "谷田部東中学校",
+      "address": "つくば市東2-25-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.053692,
+        140.131725
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 25,
+      "name": "栄小学校",
+      "address": "つくば市金田54",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.103354,
+        140.143423
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 26,
+      "name": "九重小学校",
+      "address": "つくば市上ノ室2126",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.085343,
+        140.130821
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 27,
+      "name": "桜南小学校",
+      "address": "つくば市大角豆789-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.064617,
+        140.151211
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 28,
+      "name": "栗原小学校",
+      "address": "つくば市栗原2018",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.127821,
+        140.117452
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 29,
+      "name": "竹園東小学校",
+      "address": "つくば市竹園3-13",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.080749,
+        140.12374
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 30,
+      "name": "並木小学校",
+      "address": "つくば市並木2-12",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.066464,
+        140.141089
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 31,
+      "name": "吾妻小学校",
+      "address": "つくば市吾妻2-16",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.083936,
+        140.109932
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 32,
+      "name": "竹園西小学校",
+      "address": "つくば市竹園2-19-4",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.076156,
+        140.118664
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 33,
+      "name": "桜中学校",
+      "address": "つくば市さくらの森32",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.098502,
+        140.129771
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 34,
+      "name": "竹園東中学校",
+      "address": "つくば市竹園3-11",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.082283,
+        140.126272
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 35,
+      "name": "並木中学校",
+      "address": "つくば市並木3-8",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.063543,
+        140.147341
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 36,
+      "name": "吾妻中学校",
+      "address": "つくば市天久保1-9-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.09307,
+        140.107789
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 37,
+      "name": "（旧）田水山小学校",
+      "address": "つくば市水守620",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.170574,
+        140.067108
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 38,
+      "name": "（旧）田井小学校",
+      "address": "つくば市神郡1200",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.192858,
+        140.096305
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 39,
+      "name": "（旧）小田小学校",
+      "address": "つくば市小田3107",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.153101,
+        140.112308
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 40,
+      "name": "（旧）山口小学校",
+      "address": "つくば市山口913",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.175366,
+        140.110669
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 41,
+      "name": "総合教育研究所",
+      "address": "つくば市大形1333-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.144761,
+        140.127948
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 42,
+      "name": "（旧）菅間小学校",
+      "address": "つくば市中菅間877",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.19866,
+        140.067073
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 43,
+      "name": "S高等学校",
+      "address": "つくば市作谷578-2",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.189218,
+        140.04986
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 44,
+      "name": "筑波山ゲートパーク",
+      "address": "つくば市北条4160",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.174586,
+        140.095619
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 45,
+      "name": "茎崎第一小学校",
+      "address": "つくば市高崎2290",
+      "note": "",
+      "type": "general",
+      "position": [
+        35.999121,
+        140.124709
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 46,
+      "name": "茎崎第二小学校",
+      "address": "つくば市上岩崎1076",
+      "note": "",
+      "type": "general",
+      "position": [
+        35.979135,
+        140.101679
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 47,
+      "name": "茎崎第三小学校",
+      "address": "つくば市小茎798-1",
+      "note": "土砂災害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        35.994669,
+        140.110249
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 48,
+      "name": "茎崎中学校",
+      "address": "つくば市小茎450",
+      "note": "",
+      "type": "general",
+      "position": [
+        35.990571,
+        140.116021
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 49,
+      "name": "高崎中学校",
+      "address": "つくば市高崎1730",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.006032,
+        140.124668
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 50,
+      "name": "春日学園義務教育学校",
+      "address": "つくば市春日2-47",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.088992,
+        140.097354
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 51,
+      "name": "市民研修センター",
+      "address": "つくば市北条1477-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.174977,
+        140.105145
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 52,
+      "name": "市民ホールつくばね",
+      "address": "つくば市北条5060",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.174129,
+        140.087552
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 53,
+      "name": "筑波交流センター",
+      "address": "つくば市北条5060",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.173852,
+        140.087274
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 54,
+      "name": "大穂交流センター",
+      "address": "つくば市筑穂1-10-4",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.136554,
+        140.081986
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 55,
+      "name": "豊里交流センター",
+      "address": "つくば市高野1197-20",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.104154,
+        140.037562
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 56,
+      "name": "谷田部交流センター",
+      "address": "つくば市谷田部4774-18",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.037012,
+        140.074697
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 57,
+      "name": "松代交流センター",
+      "address": "つくば市松代4-16-3",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.062855,
+        140.104014
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 58,
+      "name": "二の宮交流センター",
+      "address": "つくば市二の宮4-6-2",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.060905,
+        140.118397
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 59,
+      "name": "春日交流センター",
+      "address": "つくば市春日2-36-１",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.089035,
+        140.099092
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 60,
+      "name": "島名交流センター",
+      "address": "つくば市島名784-30",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.073532,
+        140.051034
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 61,
+      "name": "小野川交流センター",
+      "address": "つくば市館野477-１",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.04473,
+        140.111913
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 62,
+      "name": "竹園交流センター",
+      "address": "つくば市竹園3-19-2",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.080245,
+        140.125364
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 63,
+      "name": "並木交流センター",
+      "address": "つくば市並木4-2-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.063534,
+        140.142706
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 64,
+      "name": "広岡交流センター",
+      "address": "つくば市下広岡410-167",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.065029,
+        140.167358
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 65,
+      "name": "つくば市民センター",
+      "address": "つくば市吾妻1-10-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.082031,
+        140.114144
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 66,
+      "name": "茎崎交流センター",
+      "address": "つくば市小茎318",
+      "note": "",
+      "type": "general",
+      "position": [
+        35.986803,
+        140.118689
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 67,
+      "name": "つくばカピオ",
+      "address": "つくば市竹園1-10-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.078978,
+        140.115926
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 68,
+      "name": "(株)常陽銀行　常陽つくばビル",
+      "address": "つくば市吾妻1-14-2",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.082607,
+        140.114906
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 69,
+      "name": "（株）筑波銀行　つくば本部ビル",
+      "address": "つくば市竹園1-7",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.07941,
+        140.112032
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 70,
+      "name": "（株）鹿島アントラーズFC　つくばアカデミーセンター",
+      "address": "つくば市みどりの中央51-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.026048,
+        140.060539
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 71,
+      "name": "つくば市谷田部農業協同組合",
+      "address": "つくば市谷田部2074-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.034736,
+        140.070793
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 72,
+      "name": "働く婦人の家",
+      "address": "つくば市沼田40-2",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.207294,
+        140.077725
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 73,
+      "name": "千勝神社",
+      "address": "つくば市泊崎173",
+      "note": "",
+      "type": "general",
+      "position": [
+        35.955292,
+        140.110133
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 74,
+      "name": "桜交流センター",
+      "address": "つくば市松塚1036-2",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.105568,
+        140.142376
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 75,
+      "name": "高齢者支援センターさくら",
+      "address": "つくば市栗原2470",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.124119,
+        140.114969
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 76,
+      "name": "秀峰筑波義務教育学校",
+      "address": "つくば市北条5073",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.17265,
+        140.086758
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 77,
+      "name": "学園の森義務教育学校",
+      "address": "つくば市学園の森二丁目15-１",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.096492,
+        140.077614
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 78,
+      "name": "みどりの学園義務教育学校",
+      "address": "つくば市みどりの中央12-１",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.026404,
+        140.056945
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 79,
+      "name": "つくば市役所コミュニティ棟",
+      "address": "つくば市研究学園1-1-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.084083,
+        140.077089
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 80,
+      "name": "吉沼交流センター",
+      "address": "つくば市吉沼790",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.147376,
+        140.015147
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 81,
+      "name": "栗原交流センター",
+      "address": "つくば市栗原5386-2",
+      "note": "水害のおそれがある場合は利用不可",
+      "type": "general",
+      "position": [
+        36.123279,
+        140.123349
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 82,
+      "name": "株式会社カスミ",
+      "address": "つくば市西大橋599-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.073405,
+        140.084232
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 83,
+      "name": "吉沼体育館",
+      "address": "つくば市西高野821",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.141385,
+        140.020366
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 84,
+      "name": "東光台体育館",
+      "address": "つくば市東光台5-13-5",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.092304,
+        140.067357
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 85,
+      "name": "大穂体育館",
+      "address": "つくば市筑穂1-10-4",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.136554,
+        140.081986
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 86,
+      "name": "豊里体育館",
+      "address": "つくば市高野1240-3",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.103318,
+        140.036307
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 87,
+      "name": "豊里柔剣道場",
+      "address": "つくば市今鹿島4262",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.109323,
+        140.037597
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 88,
+      "name": "研究学園小学校",
+      "address": "つくば市研究学園2-26",
+      "note": "停電・断水時トイレ使用可能(屋外)",
+      "type": "general",
+      "position": [
+        36.081688,
+        140.071075
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 89,
+      "name": "研究学園中学校",
+      "address": "つくば市研究学園2-26",
+      "note": "停電・断水時トイレ使用可能(屋外)",
+      "type": "general",
+      "position": [
+        36.081688,
+        140.071075
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 90,
+      "name": "香取台小学校",
+      "address": "つくば市島名1716（香取台A50街区1）",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.062408,
+        140.054594
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 91,
+      "name": "かとりだい交流館",
+      "address": "つくば市島名1716（香取台A50街区1）",
+      "note": "停電・断水時トイレ使用可能",
+      "type": "general",
+      "position": [
+        36.063315,
+        140.054695
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 92,
+      "name": "みどりの南小学校",
+      "address": "つくば市みどりの南106-3",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.012107,
+        140.052104
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 93,
+      "name": "みどりの南中学校",
+      "address": "つくば市みどりの南106-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.011374,
+        140.050719
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 94,
+      "name": "洞峰公園",
+      "address": "つくば市二の宮2-20",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.059723,
+        140.121521
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 95,
+      "name": "さくら小学校",
+      "address": "つくば市春風台16-1",
+      "note": "停電・断水時トイレ使用可能(体育館)",
+      "type": "general",
+      "position": [
+        36.110262,
+        140.124319
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 96,
+      "name": "谷田部総合体育館",
+      "address": "つくば市谷田部4711",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.03547,
+        140.07559
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 97,
+      "name": "桜総合体育館",
+      "address": "つくば市流星台63",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.0944379,
+        140.1296321
+      ],
+      "positionSource": "つくば市施設ページ"
+    },
+    {
+      "id": 98,
+      "name": "筑波総合体育館",
+      "address": "つくば市北条1477-1",
+      "note": "",
+      "type": "general",
+      "position": [
+        36.174006,
+        140.103488
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 99,
+      "name": "県立つくば特別支援学校",
+      "address": "つくば市玉取2100",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.126645,
+        140.105038
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 100,
+      "name": "特別養護老人ホーム新つくばホーム",
+      "address": "つくば市学園の森3-29-2",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.094072,
+        140.091064
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 101,
+      "name": "特別養護老人ホームつくばの杜",
+      "address": "つくば市吉瀬1017-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.075402,
+        140.149187
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 102,
+      "name": "特別養護老人ホームアイリスコート",
+      "address": "つくば市上横場429-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.051838,
+        140.087827
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 103,
+      "name": "特別養護老人ホーム大地と大空",
+      "address": "つくば市稲荷原1241-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.006875,
+        140.114296
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 104,
+      "name": "特別養護老人ホームはなみずき",
+      "address": "つくば市下原525-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.039867,
+        140.13253
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 105,
+      "name": "ラ・フィーネつくば根",
+      "address": "つくば市小和田476-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.16784,
+        140.110921
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 106,
+      "name": "みもり園",
+      "address": "つくば市水守859-4",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.169734,
+        140.052241
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 107,
+      "name": "つくば根学園",
+      "address": "つくば市小和田366",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.16693,
+        140.110449
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 108,
+      "name": "筑峯学園",
+      "address": "つくば市平沢655-4",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.182,
+        140.110225
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 109,
+      "name": "あいリレーつくば",
+      "address": "つくば市要273-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.117027,
+        140.086723
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 110,
+      "name": "グループホーム　たんぽぽ",
+      "address": "つくば市谷田部3393-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.022065,
+        140.078832
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 111,
+      "name": "小規模多機能型居宅介護　なかよし",
+      "address": "つくば市北条4326-2",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.175946,
+        140.090044
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 112,
+      "name": "小規模特別養護老人ホーム　トレランス田村",
+      "address": "つくば市上横場2290-9",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.039799,
+        140.089969
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 113,
+      "name": "特別養護老人ホーム　フロンティア",
+      "address": "つくば市上郷1600-3",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.106121,
+        140.012402
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 114,
+      "name": "介護老人保健施設　プレミエール元気館",
+      "address": "つくば市谷田部6107-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.042914,
+        140.08043
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 115,
+      "name": "グループホーム　筑水苑",
+      "address": "つくば市谷田部6107-1",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.043096,
+        140.081246
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 116,
+      "name": "介護付き有料老人ホーム　サンシャイン・ヴィラつくば倶楽夢",
+      "address": "つくば市谷田部6107-2",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.042294,
+        140.08067
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 117,
+      "name": "サービス付き高齢者向け住宅　サンシャインコンフォートつくば",
+      "address": "つくば市台町2-3-10",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.038602,
+        140.083907
+      ],
+      "positionSource": "国土地理院"
+    },
+    {
+      "id": 118,
+      "name": "グループホーム美桜",
+      "address": "つくば市小野川10-12",
+      "note": "福祉避難所",
+      "type": "welfare",
+      "position": [
+        36.049975,
+        140.112618
+      ],
+      "positionSource": "国土地理院"
+    }
+  ]
+}
